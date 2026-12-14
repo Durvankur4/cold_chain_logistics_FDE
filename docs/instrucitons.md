@@ -22,3 +22,6 @@ Windows :
   --name legacy-mssql ^
   -d mcr.microsoft.com/mssql/server:2022-latest
 ```
+
+- install requirements.txt using 
+```pip install -r requirements.txt```
