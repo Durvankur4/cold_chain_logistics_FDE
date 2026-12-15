@@ -25,3 +25,18 @@ Windows :
 
 - install requirements.txt using 
 ```pip install -r requirements.txt```
+
+```
+On Windows, run in PowerShell with WinGet installed:
+winget install --id Microsoft.msodbcsql.18 --exact --source winget --accept-package-agreements --accept-source-agreements
+
+
+On macOS, run in Terminal with Homebrew installed:
+brew tap microsoft/mssql-release https://github.com/Microsoft/homebrew-mssql-release
+brew trust --formula microsoft/mssql-release/msodbcsql18
+HOMEBREW_ACCEPT_EULA=Y brew install msodbcsql18
+This also installs the required unixODBC dependency. Microsoft’s macOS instructions
+```
+
+
+- run the python script/ingest_legacy_data.py
