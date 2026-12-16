@@ -42,3 +42,9 @@ This also installs the required unixODBC dependency. Microsoft’s macOS instruc
 # Connecting to the database
 
 - use VS code extension : "SQL Server (mssql)" by microsoft
+
+# Pinecone connection
+
+https://app.pinecone.io/ > get api key
+Use it in .env
+run python scripts\ingest_sop_pinecone.py
