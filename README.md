@@ -2,14 +2,6 @@
 
 A forward-deployed engineering (FDE) prototype that lets logistics dispatchers ask natural-language questions about refrigerated fleet data and receive incident recommendations based on operating procedures.
 
-## Demo
-
-<!-- TODO: add demo GIF -->
-<!-- TODO: add live demo link -->
-**TODO:** Add a demo GIF or short video showing a dispatcher investigating a temperature breach, inspecting tool calls, and opening the audit log.
-
-**Live demo:** TODO: add live link.
-
 ## Case study
 
 ### Client problem
@@ -17,8 +9,6 @@ A forward-deployed engineering (FDE) prototype that lets logistics dispatchers a
 The scenario is a Southern California logistics operation carrying refrigerated goods. Dispatchers need to combine fleet temperature records, local weather and incident procedures to decide whether to restart cooling, reroute a vehicle or escalate an incident. In this prototype, fleet records are stored in a SQL Server table with abbreviated column names to imitate a legacy database.
 
 The project uses a [public Kaggle logistics dataset](https://www.kaggle.com/datasets/datasetengineer/logistics-and-supply-chain-dataset) and a sample operating procedure. It is an exploratory team project, not a documented client deployment.
-
-<!-- TODO: clarify whether this scenario came from a real client or was designed by the team -->
 
 ### Approach
 
@@ -30,7 +20,7 @@ A dispatch console and terminal chat agent that investigate temperature breaches
 
 ### Outcome
 
-**TODO:** Add the outcome: who tested the prototype, what feedback they gave, and how it changed incident investigation time or accuracy.
+No user-testing results or investigation-time measurements are recorded in the repository.
 
 ## Why it matters
 
@@ -196,17 +186,7 @@ Example question:
 
 ## Results / benchmarks
 
-<!-- TODO: add measured results -->
-No recorded benchmark results are available. [docs/instrucitons.md](docs/instrucitons.md) contains manual test questions.
-
-| Measurement | Value |
-| --- | --- |
-| Correct tool selection on N dispatcher questions | TODO |
-| Temperature-breach and escalation detection accuracy on N labeled incidents | TODO |
-| Recommendations supported by the cited procedure | TODO |
-| Blocked attempts to modify fleet data or read the raw table | TODO |
-| Median and p95 latency per question | TODO |
-| Cost per question for local and hosted models | TODO |
+No recorded benchmark results are available. [docs/instrucitons.md](docs/instrucitons.md) contains manual test questions. Tool-selection accuracy, incident detection, latency, and cost have not been measured yet.
 
 ## Project structure
 
@@ -246,7 +226,5 @@ This is a collaborative project. Commit authors on the default branch:
 - [rathadarsh061](https://github.com/rathadarsh061)
 
 See the full [contributors list](https://github.com/Durvankur4/cold_chain_logistics_FDE/graphs/contributors).
-
-**TODO:** Describe each contributor's role.
 
 Author of this README: [Durvankur Chavan](https://github.com/Durvankur4).
